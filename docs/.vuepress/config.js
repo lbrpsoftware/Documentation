@@ -610,52 +610,6 @@ export default defineUserConfig({
                   },
                 ]
               },
-              {
-                text: '🦄 Developer Manuals',
-                link: '/EN/Cloud/DevManuals/',
-                collapsed: true,
-                children: [
-                  {
-                    text: 'Identity',
-                    link: '/EN/Cloud/DevManuals/Identity/',
-                  },
-                  {
-                    text: 'Fod',
-                    link: '/EN/Cloud/DevManuals/Fod/',
-                  },
-                  {
-                    text: 'Testing Documents',
-                    link: '/EN/Cloud/DevManuals/Documents/',
-                  },
-                  {
-                    text: 'Testing SFTP and E-mail inbound',
-                    link: '/EN/Cloud/DevManuals/Common/',
-                  },
-                  {
-                    text: 'Testing Scrada inbound',
-                    link: '/EN/Cloud/DevManuals/Scrada/',
-                  },
-                  {
-                    text: 'Code',
-                    link: '/EN/Cloud/DevManuals/Code/',
-                    collapsed: true,
-                    children: [
-                      {
-                        text: 'Delphi',
-                        link: '/EN/Cloud/DevManuals/Code/Delphi/',
-                      },
-                      {
-                        text: 'Curl',
-                        link: '/EN/Cloud/DevManuals/Code/Curl/',
-                      },
-                      {
-                        text: 'C#',
-                        link: '/EN/Cloud/DevManuals/Code/CSharp/',
-                      },
-                    ]
-                  },
-                ]
-              },
             ]
           },
           {
@@ -1284,52 +1238,6 @@ export default defineUserConfig({
                   },
                 ]
               },
-              {
-                text: '🦄 Developer Handleidingen',
-                link: '/NL/Cloud/DevManuals/',
-                collapsed: true,
-                children: [
-                  {
-                    text: 'Identity',
-                    link: '/NL/Cloud/DevManuals/Identity/',
-                  },
-                  {
-                    text: 'Fod',
-                    link: '/NL/Cloud/DevManuals/Fod/',
-                  },
-                  {
-                    text: 'Documenten testen',
-                    link: '/NL/Cloud/DevManuals/Documents/',
-                  },
-                  {
-                    text: 'SFTP en Ee-mail inbound testen',
-                    link: '/NL/Cloud/DevManuals/Common/',
-                  },
-                  {
-                    text: 'Scrada inbound testen',
-                    link: '/NL/Cloud/DevManuals/Scrada/',
-                  },
-                  {
-                    text: 'Code',
-                    link: '/NL/Cloud/DevManuals/Code/',
-                    collapsed: true,
-                    children: [
-                      {
-                        text: 'Delphi',
-                        link: '/NL/Cloud/DevManuals/Code/Delphi/',
-                      },
-                      {
-                        text: 'Curl',
-                        link: '/NL/Cloud/DevManuals/Code/Curl/',
-                      },
-                      {
-                        text: 'C#',
-                        link: '/NL/Cloud/DevManuals/Code/CSharp/',
-                      },
-                    ],
-                  },
-                ]
-              },
             ]
           },
           {
@@ -1375,42 +1283,6 @@ export default defineUserConfig({
             text: '🌐 Plateforme Cloud',
             link: '/FR/Cloud/',
             collapsed: true,
-            children: [
-              {
-                text: '🦄 Manuels Développeur',
-                link: '/FR/Cloud/DevManuals/',
-                collapsed: true,
-                children: [
-                  {
-                    text: 'Identity',
-                    link: '/FR/Cloud/DevManuals/Identity/',
-                  },
-                  {
-                    text: 'Fod',
-                    link: '/FR/Cloud/DevManuals/Fod/',
-                  },
-                  {
-                    text: 'Code',
-                    link: '/FR/Cloud/DevManuals/Code/',
-                    collapsed: true,
-                    children: [
-                      {
-                        text: 'Delphi',
-                        link: '/FR/Cloud/DevManuals/Code/Delphi/',
-                      },
-                      {
-                        text: 'Curl',
-                        link: '/FR/Cloud/DevManuals/Code/Curl/',
-                      },
-                      {
-                        text: 'C#',
-                        link: '/FR/Cloud/DevManuals/Code/CSharp/',
-                      },
-                    ]
-                  },
-                ]
-              },
-            ]
           },
         ]
       },
