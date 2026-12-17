@@ -19,7 +19,7 @@ Finasset werkt standaard met de organisatie van het actieve dossier (bovenaan zi
 ### 3.1 Tabblad Inbound
 
 - Met **Refresh** haalt u de beschikbare documenten op uit de cloud.
-- Met het vinkje **Only not Downloaded** toont Finasset enkel de documenten die nog niet werden gedownload. Zet u het vinkje uit, dan filtert u op de datum **Search after...** (standaard 7 dagen terug).
+- Met het vinkje **Only not Downloaded** toont Finasset enkel de documenten die nog niet werden gedownload. Zet u het vinkje uit, dan filtert u op de periode **From date** tot **To date** (standaard 7 dagen terug tot vandaag). Met de pijlknoppen **Previous month** / **Next month** schuift u de volledige periode één maand terug of vooruit. Een periode is beperkt tot maximum 31 dagen per ophaalactie; kiest u een langere periode, dan stelt Finasset de einddatum automatisch bij.
 - Verwerpte documenten worden met een groene achtergrond weergegeven.
 - Selecteer de documenten die u wil downloaden (met de selecteerknoppen kiest u alle of geen regels) en klik op **Download**.
 

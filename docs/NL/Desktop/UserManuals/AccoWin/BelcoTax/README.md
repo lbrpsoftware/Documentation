@@ -119,6 +119,8 @@ _Tip: maak eerst een testbestand aan om door te sturen naar Belcotax, hiermee ka
 
 Selecteer de dossiers welke moeten worden opgenomen in het XML-bestand dat u wil doorsturen via Belcotax en druk op de knop OK.
 
+De map waarin het XML-bestand wordt bewaard stelt u in via menu **Parameters - Algemene opties** (tab **Belcotax**). Met de knop **Standaard mappen...** op de tab **Intervat** zet u die map in één keer op de standaardlocatie `\_XML` onder de AccoWin-map. De opgaven worden rechtstreeks in deze map bewaard: één verzendingsbestand bevat immers de opgaven van alle geselecteerde dossiers (zie [Parameters](../Settings/README.md)).
+
 Vervolgens wordt het scherm getoond om de BELCOTAX toepassing te starten. Door de klikken op **_Locatie bestand kopiëren_** kan men de locatie in het geheugen plaatsen om achteraf te plakken.
 
 ![Image 15](https://s3-eu-central-1.amazonaws.com/euc-cdn.freshdesk.com/data/helpdesk/attachments/production/101015172212/original/Bgeedbf-NRQQOwMoi_ajorzjQ3JCvFsXVA.png?1654073533)

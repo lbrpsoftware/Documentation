@@ -1,3 +1,5 @@
+# https://github.com/lbrpsoftware/ABF/issues/340
+
 # Desktop - AccoWin - FOD (MyMinFin, Intervat & Belcotax)
 
 ## 1. Inleiding
@@ -22,11 +24,11 @@ Selecteer het menu **Connect - MyMinFin Documents**. AccoWin werkt standaard met
 ### 3.1 Tabblad Inbound
 
 - Met **Refresh** haalt u de beschikbare documenten op uit de cloud.
-- Met het vinkje **Only not Downloaded** toont AccoWin enkel de documenten die nog niet werden gedownload. Zet u het vinkje uit, dan filtert u op de datum **Search after...** (standaard 7 dagen terug).
+- Met het vinkje **Only not Downloaded** toont AccoWin enkel de documenten die nog niet werden gedownload. Zet u het vinkje uit, dan filtert u op de periode **From date** tot **To date** (standaard 7 dagen terug tot vandaag). Met de pijlknoppen **Previous month** / **Next month** schuift u de volledige periode één maand terug of vooruit. Een periode is beperkt tot maximum 31 dagen per ophaalactie; kiest u een langere periode, dan stelt AccoWin de einddatum automatisch bij.
 - Verwerpte documenten worden met een groene achtergrond weergegeven.
 - Selecteer de documenten die u wil downloaden (met de selecteerknoppen kiest u alle of geen regels) en klik op **Download**.
 
-AccoWin bewaart de gedownloade bestanden in de downloadmap, per btw-nummer van het dossier in een eigen submap. De bestandsnaam wordt uniek gemaakt met de datum van het document en zo nodig een volgnummer, zodat niets wordt overschreven. Gedownloade documenten worden in de cloud als verwerkt gemarkeerd en verschijnen daarna niet meer bij **Only not Downloaded**. Het resultaat per bestand verschijnt in het statusvenster; de voortgang ziet u in de tijdbalk.
+AccoWin bewaart de gedownloade bestanden in de downloadmap, per btw-nummer van het dossier in een eigen submap. U stelt deze downloadmap in via menu **Parameters - Algemene opties** (tab **Intervat**, groep *Standaard paden downloaden documenten (FOD / eBox)*). De downloadmap mag net als de aangiftemappen een dossiersubmap-variabele bevatten (bv. `<VAT>`), die AccoWin bij het downloaden vervangt door de gegevens van het huidige dossier; daarna krijgt elk btw-nummer zijn eigen submap. De bestandsnaam wordt uniek gemaakt met de datum van het document en zo nodig een volgnummer, zodat niets wordt overschreven. Gedownloade documenten worden in de cloud als verwerkt gemarkeerd en verschijnen daarna niet meer bij **Only not Downloaded**. Het resultaat per bestand verschijnt in het statusvenster; de voortgang ziet u in de tijdbalk.
 
 Dubbelklik op een regel om het bestand te openen.
 
@@ -34,7 +36,7 @@ Dubbelklik op een regel om het bestand te openen.
 
 Op het tabblad **Downloads** beheert u de gedownloade bestanden:
 
-- **Root Directory**: de map waar de documenten worden bewaard.
+- **Root Directory**: de map waar de documenten worden bewaard (instellen via menu **Parameters - Algemene opties**, tab **Intervat**).
 - **Archive**: verplaatst de geselecteerde bestanden naar de submap Archived.
 - **Delete**: verwijdert de geselecteerde bestanden.
 - Dubbelklik opent het geselecteerde bestand.
@@ -60,7 +62,7 @@ Op het tabblad **Outbound** volgt u per aangifte de status op:
 - **Created**: de aangifte werd doorgestuurd naar de FOD en verwerkt.
 - **Error**: er is een fout opgetreden; de toelichting vindt u in de kolom Remark.
 
-Met de vinkjes **Created** en **Error** en de datumfilter **"Created" older than** bepaalt u welke aangiften worden getoond (standaard 2 dagen terug). Klik op **Refresh** om de actuele status op te halen.
+Met de vinkjes **Created** en **Error** en de periodefilter **From date** tot **To date** (standaard 2 dagen terug tot vandaag) bepaalt u welke aangiften worden getoond. Met **Previous month** / **Next month** schuift u de volledige periode één maand terug of vooruit (maximum 31 dagen per ophaalactie). Klik op **Refresh** om de actuele status op te halen.
 
 ## 5. Fiches 281.20 / 281.50 indienen (Belcotax-On-Web)
 
@@ -94,7 +96,7 @@ De indiening bij de FOD gebeurt asynchroon. Op het tabblad **Outbound** volgt u 
 - **Accepted**: de FOD heeft de verzending goedgekeurd.
 - **Error**: er is een fout opgetreden; bij de regel staat een toelichting in de kolom Remark. De leden van de organisatie ontvangen hierover ook een e-mail.
 
-Met de vinkjes (Created, Accepted, Error) en de datumfilter kunt u bepalen welke statussen en periode worden getoond. Klik op **Refresh** om de actuele status op te halen.
+Met de vinkjes (Created, Accepted, Error) en de periodefilter **From date** tot **To date** (standaard 2 dagen terug tot vandaag) bepaalt u welke statussen en periode worden getoond. Met **Previous month** / **Next month** schuift u de volledige periode één maand terug of vooruit (maximum 31 dagen per ophaalactie). Klik op **Refresh** om de actuele status op te halen.
 
 Selecteer één of meer verzendingen in de lijst en klik op **Download JSON** om de JSON-variant van een doorgestuurd XML-bestand te downloaden. De cloud haalt het bewaarde XML-bestand op, zet het om naar het nieuwe BOW-formaat (JSON Lines) en slaat het resultaat op in de map waar ook de Belcotax-opgaven worden bewaard. Het bestand krijgt dezelfde naam als het XML-bestand, maar met de extensie `.jsonl`. Bestaat het bestand al, dan wordt er een volgnummer toegevoegd, zodat niets wordt overschreven.
 

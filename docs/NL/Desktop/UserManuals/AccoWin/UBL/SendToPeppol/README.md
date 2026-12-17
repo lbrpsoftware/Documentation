@@ -14,7 +14,7 @@ Via menu **UBL** > **Send UBL to Peppol** opent u het venster <ins>Send UBL's to
 Op de tab <ins>Outbound</ins> volgt u de verzonden documenten op:
 
 - <ins>State</ins>: filter op <ins>Created</ins> (verstuurd, wachtend), <ins>Processed</ins> (verwerkt), <ins>Error</ins> (fout), <ins>Not On Peppol</ins> (niet op Peppol terechtgekomen) of <ins>Other</ins>.
-- <ins>"Created" older than</ins>: toon enkel documenten die ouder zijn dan een gekozen periode, bijvoorbeeld om trage leveringen op te sporen.
+- <ins>From date</ins> / <ins>To date</ins>: toon de documenten uit een gekozen periode (standaard 2 dagen terug tot vandaag, maximum 31 dagen per ophaal), bijvoorbeeld om trage leveringen op te sporen. Met <ins>Previous month</ins> / <ins>Next month</ins> schuift u de volledige periode één maand terug of vooruit.
 - <ins>Refresh</ins>: de lijst vernieuwen.
 
 ---

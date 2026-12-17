@@ -35,6 +35,7 @@ De werkwijze om een BTW-aangifte te maken van een dossier blijft ongewijzigd in 
   - <ins>Indiener</ins>: Dit zijn de persoonsgegevens en het BTW-nummer van de persoon die de BTW-aangiften gaat indienen.
   - <ins>Periode</ins>: Hier moet u het jaar, de maand en/of het kwartaal selecteren van de BTW-aangiften die u wilt indienen. Het programma vult hier automatisch de gegevens van de vorige periode in. Zo zal AccoWin in januari 2008 bijvoorbeeld automatisch als jaar '2007', als maand 'december' en als kwartaal '4de kwartaal' selecteren.
   - <ins>Bestand</ins>: Hier kunt u de locatie waar u het bestand wilt bewaren aanpassen. U ziet ook de unieke referentie die AccoWin zal gebruiken voor het bestand. Deze unieke referentie kan niet worden aangepast.
+  - <ins>Bewaarlocatie met variabele</ins>: bevat de bewaarlocatie een variabele zoals `<VAT>` (BTW-nummer), `<REFERTE>` (dossierreferte) of `<NAME>` (dossiernaam), dan vervangt AccoWin die bij het genereren automatisch door de gegevens van het dossier waarvoor u de aangifte maakt. U stelt deze bewaarlocaties in via menu **Parameters - Algemene opties** met de knop **Standaard mappen...**; zie [Parameters](../Settings/README.md).
 
 ![Image 4]()
 

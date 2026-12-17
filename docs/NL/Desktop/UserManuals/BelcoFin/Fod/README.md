@@ -41,7 +41,7 @@ De indiening bij de FOD gebeurt asynchroon. Op het tabblad **Outbound** volgt u 
 - **Accepted**: de FOD heeft de verzending goedgekeurd.
 - **Error**: er is een fout opgetreden; bij de regel staat een toelichting in de kolom Remark. De leden van de organisatie ontvangen hierover ook een e-mail.
 
-Met de vinkjes bovenaan (Created, Accepted, Error) en de datumfilter kunt u bepalen welke statussen en periode worden getoond. Klik op **Refresh** om de actuele status op te halen.
+Met de vinkjes bovenaan (Created, Accepted, Error) en de periodefilter **From date** tot **To date** (standaard 2 dagen terug tot vandaag) bepaalt u welke statussen en periode worden getoond. Met **Previous month** / **Next month** schuift u de volledige periode één maand terug of vooruit (maximum 31 dagen per ophaalactie). Klik op **Refresh** om de actuele status op te halen.
 
 Selecteer één of meer verzendingen in de lijst en klik op **Download JSON** om de JSON-variant van een doorgestuurd XML-bestand te downloaden. De cloud haalt het bewaarde XML-bestand op, zet het om naar het nieuwe BOW-formaat (JSON Lines) en slaat het resultaat op in de map waar ook de Belcotax-opgaven worden bewaard (in te stellen via menu **Parameters - Algemene opties**). Het bestand krijgt dezelfde naam als het XML-bestand, maar met de extensie `.jsonl`. Bestaat het bestand al, dan wordt er een volgnummer toegevoegd (`_1`, `_2`, ...), zodat niets wordt overschreven. De resultaten per bestand verschijnen in het statusvenster.
 
@@ -62,7 +62,7 @@ Selecteer het menu **Connect - MyMinFin Documents**. BelcoFin werkt met uw eigen
 ### 6.1 Tabblad Inbound
 
 - Met **Refresh** haalt u de beschikbare documenten op uit de cloud.
-- Met het vinkje **Only not Downloaded** toont BelcoFin enkel de documenten die nog niet werden gedownload. Zet u het vinkje uit, dan filtert u op de datum **Search after...** (standaard 7 dagen terug).
+- Met het vinkje **Only not Downloaded** toont BelcoFin enkel de documenten die nog niet werden gedownload. Zet u het vinkje uit, dan filtert u op de periode **From date** tot **To date** (standaard 7 dagen terug tot vandaag). Met de pijlknoppen **Previous month** / **Next month** schuift u de volledige periode één maand terug of vooruit. Een periode is beperkt tot maximum 31 dagen per ophaalactie; kiest u een langere periode, dan stelt BelcoFin de einddatum automatisch bij.
 - Verwerpte documenten worden met een groene achtergrond weergegeven.
 - Selecteer de documenten die u wil downloaden (met de selecteerknoppen kiest u alle of geen regels) en klik op **Download**.
 
