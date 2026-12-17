@@ -259,7 +259,7 @@ export default defineUserConfig({
                       },
                       {
                         text: 'Meal vouchers (Pluxee)',
-                        link: '/EN/Desktop/UserManuals/BelcoFin/MealVouchers/',
+                        link: '/EN/Desktop/UserManuals/BelcoFin/Pluxee/',
                       },
                       {
                         text: 'Share options',
@@ -879,7 +879,7 @@ export default defineUserConfig({
                       },
                       {
                         text: 'Maaltijdcheques (Pluxee)',
-                        link: '/NL/Desktop/UserManuals/BelcoFin/MealVouchers/',
+                        link: '/NL/Desktop/UserManuals/BelcoFin/Pluxee/',
                       },
                       {
                         text: 'Aandelenopties',

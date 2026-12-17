@@ -11,7 +11,7 @@
 - [Cloud](Cloud/README.md)
 
 - [Benefits in kind (VAA)](Vaa/README.md)
-- [Meal vouchers (Pluxee)](MealVouchers/README.md)
+- [Meal vouchers (Pluxee)](Pluxee/README.md)
 - [Share options](ShareOptions/README.md)
 - [Rental requalification](Requalification/README.md)
 - [Vehicle and housing](VehicleHousing/README.md)
