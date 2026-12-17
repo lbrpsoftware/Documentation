@@ -44,7 +44,7 @@ De flow is **uitgaand**: het legacy-pakket (BelcoFin) genereert per aangever en 
 <img src="../post.png" alt="post.png" /> [/pluxee/document/send](https://abfapi.dev.corpgroup.site/swagger/index.html)
 
 - `POST` met **`multipart/form-data`**: één of meerdere `.xml`-bestanden in het formulierveld `xmlFiles` (max 50 MB per bestand).
-- Het endpoint staat **niet** in de Swagger UI (het is bewust verborgen) — gebruik de knop in de **Pluxee**-pagina van het frontend of het legacy-pakket (BelcoFin: *Finprof → Maaltijdcheques bestellen*), of een `curl`:
+- Het endpoint staat **niet** in de Swagger UI (het is bewust verborgen) — gebruik de knop in de **Pluxee**-pagina van het frontend of het legacy-pakket (BelcoFin: *Connect → Maaltijdcheques bestellen*), of een `curl`:
 
    ```bash
    curl -X POST "https://abfapi.dev.corpgroup.site/pluxee/document/send" \

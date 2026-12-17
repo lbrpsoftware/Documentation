@@ -6,7 +6,7 @@
 
 There is **one file per declarant per month** containing all directors of that declarant who have meal vouchers that month. The order concerns **electronic meal vouchers** (product `MVE`).
 
-This requires a **licence with the option "Export payroll bookings social secretariat format"**; when you do not see the menu item, contact your reseller.
+This requires a licence with the option **"Connect"** — a **separate licence option** for the **Connect** menu — and with the option **"Export payroll bookings social secretariat format"**; when you do not see the menu item, contact your reseller.
 
 ## 2. Requirements
 
@@ -34,7 +34,7 @@ The **employer contribution** is not passed on in the order file — it is only 
 
 ## 4. Ordering meal vouchers
 
-1. Choose **Maaltijdcheques bestellen** (Order meal vouchers) in the **Finprof** menu. The selection screen opens.
+1. Choose **Maaltijdcheques bestellen** (Order meal vouchers) in the **Connect** menu. The selection screen opens.
 2. You only see the **active declarants** for which **Maaltijdcheques bestellen bij** is set to **Pluxee**. With the **search box** you quickly find a declarant back; click the **column headers** to sort the list.
 3. Choose the **year** (by default the Finprof book year) and the **month** you want to order for. The quarter is not used.
 4. Under **Aan te maken xml-bestand** (XML file to create) choose whether you create a **Definitief** (final) or a **Test** order (by default **Test**). This choice ends up in the file name (`R` = real, `T` = test) — Pluxee validates test orders but does not execute them. Send the first orders as **Test** for sure.

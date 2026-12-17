@@ -6,7 +6,7 @@
 
 Er is **één bestand per aangever per maand** met daarin alle bedrijfsleiders van die aangever die die maand maaltijdcheques hebben. De bestelling betreft **elektronische maaltijdcheques** (product `MVE`).
 
-Hiervoor is een **licentie met de optie "Export loonboekingen formaat sociaal secretariaat"** nodig; ziet u het menu-item niet, neem dan contact op met uw verdeler.
+Hiervoor is een licentie nodig met de optie **"Connect"** — dat is een **aparte licentie-optie** voor het menu **Connect** — én met de optie **"Export loonboekingen formaat sociaal secretariaat"**; ziet u het menu-item niet, neem dan contact op met uw verdeler.
 
 ## 2. Voorwaarden
 
@@ -34,7 +34,7 @@ De **werkgeversbijdrage** wordt niet in het bestelbestand doorgegeven — zij wo
 
 ## 4. Maaltijdcheques bestellen
 
-1. Kies in het menu **Finprof → Maaltijdcheques bestellen**. Het selectiescherm opent.
+1. Kies in het menu **Connect → Maaltijdcheques bestellen**. Het selectiescherm opent.
 2. U ziet alleen de **actieve aangevers** bij wie **Maaltijdcheques bestellen bij** op **Pluxee** staat. Met het **zoekveld** vindt u snel een aangever terug; op de **kolomkoppen** sorteert u de lijst.
 3. Kies het **jaar** (standaard het boekjaar van Finprof) en de **maand** waarvoor u wilt bestellen. Het kwartaal wordt niet gebruikt.
 4. Kies onder **Aan te maken xml-bestand** of u een **Definitief** of een **Test**-bestelling aanmaakt (standaard **Test**). Deze keuze komt in de bestandsnaam (`R` = reëel, `T` = test) — Pluxee controleert testbestellingen, maar voert ze niet uit. Stuur de eerste bestellingen zeker als **Test**.
